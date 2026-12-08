@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2256-minimum-average-difference](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/2256-minimum-average-difference) |
+| [2270-number-of-ways-to-split-array](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/2270-number-of-ways-to-split-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Backtracking
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/2256-minimum-average-difference) |
+| [2270-number-of-ways-to-split-array](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/2270-number-of-ways-to-split-array) |
 ## Enumeration
 |  |
 | ------- |
