@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0022-generate-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
 | ------- |
