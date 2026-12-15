@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0496-next-greater-element-i](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0496-next-greater-element-i) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## String
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0239-sliding-window-maximum](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0239-sliding-window-maximum) |
+| [0496-next-greater-element-i](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0496-next-greater-element-i) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2256-minimum-average-difference](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/2256-minimum-average-difference) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0496-next-greater-element-i) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Greedy
 |  |
@@ -158,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
