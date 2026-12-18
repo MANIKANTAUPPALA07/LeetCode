@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0037-sudoku-solver) |
 | [0496-next-greater-element-i](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0496-next-greater-element-i) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0037-sudoku-solver](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0078-subsets) |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0052-n-queens-ii) |
@@ -56,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0052-n-queens-ii) |
 ## Bit Manipulation
@@ -178,4 +182,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Matrix
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/MANIKANTAUPPALA07/LeetCode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
